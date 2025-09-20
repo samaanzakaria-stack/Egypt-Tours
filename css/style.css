@@ -1,0 +1,628 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.header{
+    background-color: rgba(255, 229, 194, 0.7);
+    height: 60px;
+    position: fixed;
+    padding: 0px 40px;
+    z-index: 200;
+}
+.header img{
+    height: inherit;
+    width: 150px;
+}
+.header input{
+    height: 32px;
+    width: 250px;
+    border-radius: 16px ;
+    border: 0;
+    left: 240px;
+    background-color: rgba(255, 217, 146, 0.81);
+}
+.nav li {
+    margin:0px  20px 0px 0px;
+    height: 30px;
+}
+.header ul{
+    float: right;
+    right: 0;
+    margin-right: 35px;
+}
+.header i{
+    left: 450px;
+}
+.destinations{
+    background-color:rgb(255, 226, 188);
+    width: 251px;
+    height: 180px;
+    visibility: hidden;
+    top: 32px;
+    border: 0.5px solid rgb(255, 208, 146);
+    opacity: 0;
+}
+.destinations li{
+    margin: 5px 0px 5px 37px;
+}
+.destinations ul{
+    margin-top: 5px;
+}
+.li-de:hover .destinations{
+    visibility: visible;
+    opacity: 1;
+}
+.destinations ul li::after , .header ul li::after{
+    content: "";
+    height: 2px; 
+    left: 0;
+    bottom: 0;
+    background-color: rgb(91, 91, 91);
+}
+.destinations li:hover::after , .header ul li:hover::after{
+    height: 2px;
+    top: 28px; 
+}
+.destinations li a{
+    text-decoration: none;
+    color: black;
+}
+/* ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+.agency{
+    background: url(../images/80.jpg) no-repeat  top;
+}
+.overlay-agency{
+    background-color: rgba(255, 229, 194, 0.3);
+}
+.info-agency h1{
+    margin-bottom: 30px;
+    font:normal  900 60px  'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(137, 78, 0);
+}
+.info-agency p{
+    line-height: 26px;
+    letter-spacing: 1.5px;
+    margin-bottom: 25px;
+    font-size: 28px;
+    color: rgb(75, 41, 0);
+}
+.info-agency button{
+    padding: 15px 22px;
+    margin-left: 5px;
+    border: none;
+    font:normal normal  20px 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: rgb(255, 216, 178);
+}
+.info-agency button:hover{
+    opacity: 0.6;
+}
+.info-agency .btn2{
+    background-color: rgb(255, 226, 197);
+}
+/* //////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+.section2{
+    background-color: rgb(255, 241, 226);
+}
+.discover-parent{
+    margin-top: 150px;
+}
+.discover-item{
+    width: 30%;
+    height: 285px;
+    border: 0.5px solid  rgb(255, 187, 105);
+    padding: 23px  0px;
+    border-radius: 20px;
+}
+.discover-info{
+    padding: 0px 23px;
+}
+.second-discover-item{
+    margin: 0px 5%;
+}
+.discover-item::after{
+    background-color: rgba(255, 211, 167, 0.852);
+}
+.discover-item:hover::after{
+    background-color: rgba(255, 225, 194, 0.2);
+}
+.discover-item i , .discover-item h2 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+/* //////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+.section3{
+    background-color: rgb(255, 237, 215);
+}
+.soul-parent{
+    width: 90%;
+}
+.soul-item{
+    width: 30.3333%;
+    height: 230px;
+    top: 45px;
+}
+.soul-item-2{
+    margin: 0px 4.5%;
+}
+.soul-overlay{
+    background-color: rgba(0, 0, 0, 0.6);
+    visibility: hidden;
+}
+.soul-info{
+    padding: 40px 0px 40px 0px;
+}
+.soul-info h2{
+    font:normal 700 29.5px 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(255, 199, 126);
+}
+.soul-info h3{
+    font:normal 700 25px 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 23px 0px;
+    color: rgb(255, 199, 126);
+}
+.soul-info a i{
+    height: 35px;
+    width: 65px;
+    background-color: rgb(255, 237, 215);
+    font-size: 25px;
+    color: rgb(231, 164, 76);
+    padding-top: 5px;
+}
+.soul-item:hover .soul-overlay{
+    visibility: visible;
+}
+.top-soul-item{
+    margin-bottom: 54px;
+}
+.soul-container{
+    top: 65px;
+}
+/* //////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+.section4{
+    background-color: rgb(255, 233, 207);
+}
+.best-parent{
+    margin-top: 50px;
+}
+.best-item1{
+    width: 27%;
+    height:230px;
+    border: 0.5px solid rgb(255, 192, 74);
+    padding: 30px  10px;
+    background-color: rgb(255, 231, 203) ;
+}
+.best-item1-2{
+    margin: 0 9.5%;
+}
+.top-best-item1{
+    margin-bottom: 40px;
+}
+.best-info{
+    top: 19px;
+    left: 57px;
+    right: 15px;
+}
+.best-item1  h2 ,.best-item1 i{
+    font-size: 35px;
+}
+.best-item1 a ,.best-item1  p{
+    font-size: 19px;
+}
+.best-item1:hover h2{
+    color: rgb(68, 52, 32);
+} 
+.best-item1  p {
+    margin-top: 15px;
+    line-height: 25px;
+    color: rgb(240, 205, 166);
+}
+.best-item1:hover p{
+    color: rgb(92, 69, 44);
+}
+.best-item1:hover::after{
+    background-color: rgba(255, 209, 153, 0.28);
+}
+.best-item1 i {
+    color: rgb(128, 73, 18);
+    margin-top: -5px;
+}
+/* //////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+.section5{
+    background-color:rgb(255, 230, 198);
+}
+.why-parent{
+    width: 80%;
+    height: 75%;
+}
+.why-info{
+    width: 60%;
+}
+.why-info h2{
+    font:normal  700 45px  'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.why-line{
+    background-color: rgb(96, 96, 96);
+    width: 83px ;
+    height: 3px;
+    border-radius: 1.5px;
+    margin: 20px 0px 45px 0px;
+}
+.why-info i{
+    margin: 20px 15px 20.5px 0px;
+    color: rgb(205, 163, 108);
+}
+.why-discreption{
+    font-size: 24px;
+    color: rgb(103, 103, 103);
+    margin-bottom: 35px;
+    line-height:36px ;
+}
+.why-img{
+    width: 36%;
+    right: 0;
+}
+.why-circles div{
+    margin-top: 6.5px;
+    width: 18px;
+    height: 18px;
+}
+.why-circle-3{
+    background-color: rgb(255, 217, 168);
+}
+.why-circle-3:hover , .why-circle-1{
+    background-color: rgb(255, 196, 129);
+}
+.why-circle-2{
+    margin: 0px 10px;
+}
+/* //////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+.section6{
+    height: 60vh;
+    background: url(../images/80.jpg) fixed center ;
+}
+.icons-container{
+    width: 80%;
+}
+.icons-container div{
+    width: 25%;
+}
+.no{
+    margin: 18px 0px 0px 0px ;
+}
+.icons-container  h2{
+    color:  rgb(91, 58, 15);
+}
+.icons-container div i{
+    font-size: 55px;
+    color: rgb(182, 124, 48);
+}
+/* //////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+.section7{
+    background-color: rgb(255, 234, 209);
+}
+.tickets-container{
+    top: 80px;
+    width: 73%;
+}
+.tickets-parent{
+    margin-top: 67px;
+}
+.tickets-item{
+    background-color: rgb(255, 238, 218);
+    border:1px solid rgb(255, 208, 155);
+    width: 30%;
+    height: 442px ;
+    padding: 30px  0px;
+}
+.tickets-item p , .tickets-item button {
+    margin-top: 25px;
+}
+.periorety , .tickets-item  h2{
+    margin-bottom: 24px;
+}
+.tickets-item-2{
+    margin: 0  5%;
+}
+.tickets-circle{
+    border: 0.5px solid rgb(255, 208, 155);
+    width: 130px;
+    height: 130px;
+    padding: 12px 0px;
+}
+.tickets-item:hover .tickets-circle{
+    border: 1px solid rgb(255, 136, 0);
+}
+.tickets-item:hover h2{
+    color: rgb(203, 157, 97);
+}
+.number{
+    font-size: 35px;
+    margin-top: 15px;
+}
+.tickets-item button{
+    padding: 2.5px 40px;
+    background-color:rgb(255, 238, 217) ;
+    border:1px solid rgb(255, 208, 155);
+    height: 35px;
+}
+.tickets-item::after , .tickets-item:hover::after{
+    background-color: rgba(255, 220, 175, 0.445);
+}
+/* //////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+.section8{
+    height: 60vh;
+    background: url(../images/Screenshot\ 2025-09-07\ 200747.png) fixed center ;
+}
+.leader-container{
+    width: 65%;
+}
+.leader-item{
+    width: 40%;
+}
+.leader-item-2{
+    margin-right: 10%;
+}
+.leader-head{
+    margin-top: 20px;
+}
+.leader-head h2 {
+    font-size: 32px;
+    color: rgb(122, 103, 75);
+}
+.leader-head h3{
+    color: rgb(124, 106, 77);
+}
+.leader-img{
+    width: 100px;
+    height: 100px;
+    margin-right: 25px;
+}
+.leader-img-1{
+    background: url(../images/Screenshot\ 2025-09-07\ 195702.png);
+}
+.leader-img-2{
+    background: url(../images/Screenshot\ 2025-09-07\ 200241.png) center;
+}
+/* //////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+.section9{
+    background-color: rgb(255, 237, 217);
+}
+.emp-parent{
+    margin-top: 100px;
+}
+.emp-item{
+    background-color: rgb(255, 232, 207);
+    width: 30%;
+    padding: 25px  0px 18px 0px;
+}
+.emp-item-2{
+    margin: 0px 5%;
+}
+.emp-item img{
+    height: 250px;
+}
+.emp-img{
+    width: 78%;
+}
+.emp-links{
+    right: 0;
+    display: none;
+}
+.emp-links a{
+    font-size: 22px;
+    width: 40px;
+    height: 40px;
+    padding: 10px;
+    background-color: rgb(255, 222, 188);
+    color:  rgb(173, 92, 0);
+}
+.emp-info h2{
+    margin: 15px 0px;
+    font-size: 28px;
+}
+.emp-info h3 ,.emp-item:hover  h2 {
+    color:rgb(255, 208, 154) ;
+}
+.emp-item:hover  h3{
+    color:rgb(55, 29, 0) ;
+}
+.emp-overlay{
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.4);
+    display: none;
+}
+.emp-item:hover .emp-overlay , .emp-item:hover .emp-links , .emp-links a{
+    display: block;
+}
+.emp-item::after ,.emp-item:hover::after{
+    background-color: rgba(255, 213, 158, 0.445);
+}
+/* //////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+.section10{
+    background-color: rgb(255, 235, 207);
+}
+.new-parent{
+    height: 525px;
+    margin-top: 37px;
+}
+.new-item{
+    width: 30%;
+    background-color: rgb(255, 230, 194);
+    padding: 20px 0px;
+    border:1px solid rgb(255, 208, 155);
+}
+.new-item-2{
+    margin: 0  5%;
+}
+.new-info{
+    padding: 0  10px;
+}
+.new-info p{
+    color:rgb(255, 203, 143) ;
+}
+.new-img{
+    width: 280px;
+    height: 280px;
+}
+.new-img-1{
+    background: url(../images/crop\,750x440\,imagewech1617266472.jpg) right;
+}
+.new-img-2{
+    background: url(../images/egypt-beaches.jpg) bottom ;
+}
+.new-img-3{
+    background: url(../images/R.jpeg) bottom ;
+}
+.new-info i{
+    margin: 18px 4px;
+}
+.second-i{
+    margin-right: 10px;
+}
+.new-info h3 , .new-info p{
+    margin-bottom: 16px;
+}
+.new-item:hover span , .new-item:hover p ,.new-info a{
+    color: rgb(162, 93, 1);
+    text-decoration: none;
+}
+.new-item:hover h3{
+    color:rgb(255, 202, 142) ;
+}
+.new-item:hover::after , .new-item::after{
+    background-color: rgba(255, 208, 154, 0.252)  ;
+}
+.new-item h3{
+    font-size: 24px;
+}
+/* //////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+.section11{
+    height: 50vh;
+    background-color:rgb(255, 232, 203);
+    padding: 18px 0px;
+}
+.section11 button {
+    width: 70px;
+    height: 70px;
+    background-color: rgb(255, 209, 148);
+    border: none;
+    margin: 10px 0px;
+}
+.section11 button  a  i{    
+    font-size: 40px ;
+    color:rgb(255, 229, 197);
+}
+.section11 button:hover{
+    background-color: rgb(226, 128, 0);
+}
+/* //////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+.tickets-info button ,.nav li ,.info-agency button{
+    cursor: pointer;
+}
+.section11 button  a  i , .section11 , .info-agency ,.new-info , .emp-links a , .emp-info ,.soul-info, .tickets-circle , .tickets-info  ,.icons-container div, .discover-item ,.destinations , .discover-heading , .soul-heading , .best-heading , .tickets-heading , .emp-heading ,.new-heading ,.why-circles{
+    text-align : center;
+}
+.section11 p , .info-agency h1 ,.emp-info h3 ,.leader-head h2 ,.soul-info h2,  .periorety , .tickets-item  h2 {
+    text-transform: uppercase;
+}
+.new-item ,.why-img, .discover-item:hover::after , .emp-item:hover::after ,.soul-overlay,  .tickets-item:hover::after , .section5 , .new-item:hover::after , .best-item1:hover::after , .emp-overlay , .overlay-agency{
+    height: 100%;
+}
+.section10 , .section9 ,.section7 ,.section4 ,.section3,.section2, .agency{
+    height: 100vh;
+}
+.header ,.soul-overlay, .section3,.destinations li:hover::after ,.discover-info, .header ul li:hover::after , .overlay-agency,.discover-parent ,.best-parent , .section4 ,.section6 ,.tickets-info,.tickets-item::after,.section8,.emp-parent,.emp-item img,.emp-overlay,.emp-item::after,.discover-item:hover::after , .emp-item:hover::after ,  .tickets-item:hover::after , .section5 , .new-item:hover::after , .best-item1:hover::after,.new-parent ,.new-item:hover::after , .new-item::after ,.section11,.section10 , .section9 ,.section7  ,.section2, .agency {
+    width: 100%;
+}
+.discover-info,.why-img , .best-info ,.best-item1 a, .tickets-info , .emp-links ,.new-info,.emp-overlay,.icons-container,.why-info,.emp-item::after  ,.soul-overlay, .tickets-item::after   , .discover-item::after , .best-item1::after , .new-item::after,.info-agency,.overlay-agency,.destinations ul li::after ,.header ul li::after, .destinations,.header input ,.header ul ,.header i{
+    position:absolute;
+}
+.discover-info,.new-info , .best-info ,.best-item1 a, .tickets-info , .emp-links{
+    z-index: 5;
+}
+.header ul li ,.destinations li,.agency,.discover-container , .best-container , .soul-container  , .emp-container ,.soul-item, .new-container,.discover-item,.section3,.best-item1,.why-parent,.section6,.tickets-container,.tickets-item,.leader-container,.emp-item,.emp-img,.new-item {
+    position: relative;
+}
+.discover-heading , .soul-heading , .best-heading , .tickets-heading , .emp-heading ,.new-heading ,.info-agency button,.discover-item i , .discover-item h2,.discover-item i , .discover-item h2 ,.discover-item p , .discover-item a,.why-info h2 , .header ul li  , .destinations li,.tickets-item p  , .tickets-item button,.leader-item p ,.new-info h3 , .new-info a , .new-info span{
+    text-transform: capitalize;
+}
+.section11 button ,.leader-img ,.tickets-circle ,.why-circles div{
+    border-radius: 50%;
+}
+.agency,.section6,.new-img-3,.new-img-2,.new-img-1,.leader-img-2,.leader-img-1,.section8{
+    background-size: cover;
+}
+.new-img,.emp-info,.emp-img,.tickets-circle,.tickets-container,.icons-container,.why-circles,.soul-overlay,.soul-parent,.discover-info,.discover-line,.best-line,.tickets-line,.emp-line,.new-line,.soul-line,.discover-container,.best-container,.tickets-container,.tickets-container,.emp-container,.new-container,.soul-container{
+    margin: auto;
+}
+.discover-item ,.soul-item,.best-item1,.why-info,.icons-container div,.tickets-item,.leader-item,.leader-head,.leader-img,.emp-item,.new-item{
+    float: left;
+}
+.header ,.emp-overlay ,.soul-overlay ,.emp-item::after ,.tickets-item::after ,.discover-item::after ,.best-item1::after, .new-item::after ,.emp-links{
+    top: 0;
+}
+.leader-container ,.icons-container,.info-agency ,.why-parent{
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+    overflow: auto;
+}
+.emp-item::after  , .tickets-item::after   , .discover-item::after , .best-item1::after , .new-item::after {
+    content: "";
+    left: 0;
+    height: 0;
+    border-radius: inherit;
+}
+*  .emp-item::after,.li-de:hover .destinations ,.destinations li:hover::after , .header ul li:hover::after, .new-item::after , .tickets-item::after ,.section11 button:hover ,.discover-item:hover::after , .emp-item:hover::after ,  .tickets-item:hover::after , .section5 , .new-item:hover::after , .best-item1:hover::after{
+    transition: 0.5s;
+}
+.header input , .header ul , .header i ,.why-info{
+    top: 50%;
+    transform: translate(0 , -50%);
+}
+.discover-heading , .soul-heading , .best-heading , .tickets-heading , .emp-heading ,.new-heading{
+    font:normal  900 50px  'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-bottom: 15px;
+}
+.discover-line, .best-line , .tickets-line , .emp-line , .new-line , .soul-line{
+    background-color: rgb(96, 96, 96);
+    width: 150px ;
+    height: 4px;
+}
+.discover-container , .best-container , .soul-container , .emp-container , .new-container{
+    top: 60px;
+    width: 80%;
+}
+.discover-item:hover   p  , .discover-item:hover   h2 ,.header ul li a {
+    color: black;
+}
+.discover-item:hover   a , .discover-item:hover   i{
+    color: rgb(231, 135, 39);
+}
+.discover-item a ,.header ul li a ,.discover-info p ,.why-info span , .emp-item h3 ,.why-info i{
+    text-decoration: none;
+}
+.discover-item i , .discover-item h2 ,.discover-item p , .discover-item a{
+    margin-bottom: 17px;
+    color: rgb(89, 89, 89);
+}
+.best-item1::after , .destinations ul li::after , .header ul li::after ,.discover-item::after{
+    width: 0;
+}
+.why-circles div , .header ul li  , .destinations li{
+    font-size: 17px;
+    display: inline-block;
+}
+.section11 img , .emp-item , .best-item1 ,.discover-line, .best-line , .tickets-line , .emp-line , .new-line , .soul-line {
+    border-radius: 15px;
+}
+.new-item , .new-img , .tickets-item , .tickets-item button,.info-agency button ,.destinations ,.soul-info a i{
+    border-radius: 10px;
+}
+.new-item a ,.new-info p ,.leader-item p ,.leader-head h3 ,.periorety , .tickets-item  h2 ,.tickets-item p , .tickets-item button ,.discover-item a ,.header ul li a ,.discover-info p ,.why-info span , .emp-item h3 ,.why-info i{
+    font-size: 20px;
+}
